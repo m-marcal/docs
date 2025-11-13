@@ -1,1 +1,1 @@
-# Homelab Documentations supported by MKdocs
+# Homelab Documentation supported by MKdocs
